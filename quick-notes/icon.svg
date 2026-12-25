@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M9 6H23L29 12V27C29 28.66 27.66 30 26 30H9C7.34 30 6 28.66 6 27V9C6 7.34 7.34 6 9 6Z" fill="url(#quick-notes-card)" />
+  <path d="M23 6L29 12H25C23.9 12 23 11.1 23 10V6Z" fill="#FFFFFF" fill-opacity="0.8" />
+  <path d="M11 16H24" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M11 21.5H22" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M11 27H19" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+  <defs>
+    <linearGradient id="quick-notes-card" x1="17.5" y1="6" x2="17.5" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FB6FF" />
+      <stop offset="1" stop-color="#3F5BE6" />
+    </linearGradient>
+  </defs>
+</svg>
