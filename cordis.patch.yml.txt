@@ -1,4 +1,0 @@
-# Inserts the plugin row; the Client artifact adds the sidebar entry and its panel.
-- insert:
-    - id: quick-notes
-      name: '@local/quick-notes'
